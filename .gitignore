@@ -1,0 +1,16 @@
+# Private development notes contain deployment-specific routing details.
+/PROJECT.md
+
+# Local SSH host fingerprints and transfer/debug artifacts.
+/router_known_hosts*
+*.tmp
+*.log
+*.tar
+*.tar.gz
+*.ipk
+*.apk
+
+# Editor and OS artifacts.
+.DS_Store
+Thumbs.db
+desktop.ini
